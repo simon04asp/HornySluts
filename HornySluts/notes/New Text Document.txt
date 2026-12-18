@@ -1,0 +1,7 @@
+cname  _domainconnect  _domainconnect.gd.domaincontrol.com.  1 timme		GOOD
+
+txt  _dmarc  v=DMARC1; p=quarantine; adkim=r; aspf=r; rua=mailto:dmarc_rua@onsecureserver.net;  1 timme 		GOOD
+
+cname  www  hornysluts.eu.  1 timme 		GOOD
+
+cname  _acme-challenge  hornysluts.eu.a2a5947319618a50.dcv.cloudflare.com.  1 timme
